@@ -1,0 +1,10 @@
+#profile 
+
+#input pattern
+added input pattern because the webpages requires inputs
+
+#feedback pattern
+added feedback pattern to inform the user of the system status
+
+#navigation pattern
+added navigation pattern for the user to navigate the webpages
